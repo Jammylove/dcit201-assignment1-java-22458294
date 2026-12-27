@@ -2,7 +2,7 @@
 
 Name: Jamila Ewusi
 Index Number: 22458294
-Repository: PASTE YOUR REPO LINK HERE
+Repository:github.com/Jammylove/dcit201-assignment1-java-22458294 
 
 ## Questions
 - q1-encapsulation: MoMoWallet
